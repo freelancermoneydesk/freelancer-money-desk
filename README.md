@@ -2,6 +2,8 @@
 
 Practical notes on the money side of freelancing: pricing, invoices, payment methods, late payments and taxes.
 
+Blog: https://freelancermoneydesk.blogspot.com
+
 ## Guides
 
 - [Hourly or per project: how to price each one](https://freelancermoneydesk.blogspot.com/2026/12/hourly-or-per-project-how-to-price-each.html)
